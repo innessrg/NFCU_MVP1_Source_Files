@@ -1,0 +1,35 @@
+apiVersion: datapower.ibm.com/v1beta3
+kind: DataPowerService
+metadata:
+  name: quickstart
+  labels:
+    backup.datapower.ibm.com/component: datapowerservice
+  namespace: nfcu-demo
+spec:
+  license:
+    accept: true
+    license: L-MBWD-G64ATA
+    use: nonproduction
+  resources:
+    limits:
+      memory: 4Gi
+    requests:
+      cpu: 1
+      memory: 4Gi
+  users:
+    - accessLevel: privileged
+      name: admin
+      passwordSecret: pat-token
+  domains:
+    - certs:
+        - certType: usrcerts
+          secret: github.ibm.com.cer
+      dpApp:
+        config:
+          - githubdemo
+      passwordMap:
+        - alias: IBM-pat-token
+          secret: pat-token
+      name: githubdemo
+  replicas: 1
+  version: 11.0-sc2
