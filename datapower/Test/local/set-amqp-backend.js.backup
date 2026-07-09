@@ -1,0 +1,20 @@
+// GatewayScript to set AMQP backend routing URL
+var sm = require('service-metadata');
+
+// Set the AMQP broker URL as the backend routing URL
+sm.routingUrl = 'amqp-broker://ActiveMQ?to=DP.E3.DOW.OUTBOUND';
+
+// Optionally use the amqp module to manipulate headers/properties
+var amqp = require('amqp');
+
+// Set AMQP message properties if needed
+// amqp.setProperty('content-type', 'application/json');
+// amqp.setProperty('delivery-mode', 2); // persistent
+// amqp.setProperty('priority', 5);
+
+// Set AMQP message annotations if needed
+// amqp.setAnnotation('x-custom-header', 'value');
+
+console.info('Backend routing URL set to: ' + sm.routingUrl);
+
+// Made with Bob

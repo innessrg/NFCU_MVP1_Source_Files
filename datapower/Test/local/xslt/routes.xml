@@ -1,0 +1,42 @@
+<routes>
+<route uri="/serviceB" target="https://secure.backend2.internal:8443/serviceB" sslprofile="demo-dpClientTLS">
+  <headers>
+    <header name="X-Route-Id" value="serviceB-route"/>
+    <header name="X-Special-Flag" value="true"/>
+  </headers>
+  <suppress-headers>
+    <header name="Authorization"/>
+    <header name="X-Internal-Only"/>
+  </suppress-headers>
+</route>
+  <route uri="/IDPH" target="http://lincoln.ilsos.net:9080/IDPH"/>
+  <route uri="/STAGEIDPH" target="http://lincolnstage.ilsos.net:9080/IDPH"/>
+  <route uri="/auth-service" target="http://apitest.ilsos.net:9080/auth-service"/>
+  <route uri="/devapecmpliancewebservice" target="http://vipadev.ilsos.net:6831/cics/services/EPA0"/>
+  <route uri="/devhdsverification" target="http://vipadev.ilsos.net:6947/cics/services/DSI02D"/>
+  <route uri="/devislosEttPort" target="http://vipadev.ilsos.net:6907/IslosEttPort"/>
+  <route uri="/devIslosEttPort" target="http://vipadev.ilsos.net:6907/cics/services/ERTI"/>
+  <route uri="/devIslosKioskrenewal" target="https://vipadev.ilsos.net:7907/cics/services/DSI02e"/>
+  <route uri="/devkmkodsandcorr" target="http://vipadev.ilsos.net:7907/cics/services/RT88"/>
+  <route uri="/devkmkioskrenewal" target="https://vipadev.ilsos.net:7907/cics/services/RT86"  sslprofile="demo-dpClientTLS"/>
+  <route uri="/devnmvinsurancewebservice" target="http://vipadev.ilsos.net:6831/cics/services/INS0"/>
+  <route uri="/devnmvclearmark" target="https://vipadev.ilsos.net:6831/cics/services/DSG02A"  sslprofile="demo-dpClientTLS"/>
+  <route uri="/devnmvclerkserv" target="http://vipadev.ilsos.net:6831/cics/services/RTIVR01A"/>
+  <route uri="/dmv-appointment-service" target="http://apitest.ilsos.net:9080/dmv-appointment-service"/>
+  <route uri="/dsoiserviceserv" target="http://vipapprd.ilsos.net:7907/cics/services/DSI02e"/>
+  <route uri="/economic-interest-service" target="http://apitest.ilsos.net:9080/economic-interest-service"/>
+  <route uri="/epaverify-service" target="https://vipapprd.ilsos.net:6831/cics/services/EPA0" sslprofile="demo-dpClientTLS"/>
+  <route uri="/facility-finder-service" target="http://apitest.ilsos.net:9080/facility-finder-service"/>
+  <route uri="/hdsverification" target="https://vipapprd.ilsos.net:6947/cics/services/DSI02D"  sslprofile="demo-dpClientTLS"/>
+  <route uri="/IslosEttPort" target="http://vipapprd.ilsos.net:6907/IslosEttPort"/>
+  <route uri="/IslosEttPort" target="http://vipapprd.ilsos.net:6907/cics/services/ERTI"/>
+  <route uri="/insuranceverification" target="http://stage.ilsos.net9080/insuranceverification"/>
+  <route uri="/kmkodsandcorr" target="http://vipapprd.ilsos.net:7907/cics/services/RT88"/>
+  <route uri="/kmkioskrenewal" target="https://vipapprd.ilsos.net:7907/cics/services/RT86"  sslprofile="demo-dpClientTLS"/>
+  <route uri="/nmvinsurancewebservice" target="http://vipapprd.ilsos.net:6831/cics/services/INS0"/>
+  <route uri="/nmvmarkservice" target="https://vipapprd.ilsos.net:6831/cics/services/DSG02A"  sslprofile="demo-dpClientTLS"/>
+  <route uri="/nmvclerkserv" target="http://vipapprd.ilsos.net:6831/cics/services/RTIVR01A"/>
+  <route uri="/notary-service" target="http://apitest.ilsos.net/notary-service"/>
+  <route uri="/traffic-cop-service" target="http://apitest.ilsos.net:9080/traffic-cop-service"/>
+  <route uri="/vehicle-plate-service" target="http://apitest.ilsos.net:9080/vehicle-plate-service"/>
+</routes>

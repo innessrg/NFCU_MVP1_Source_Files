@@ -1,0 +1,138 @@
+{
+  "routes": [
+    {
+      "uri": "/serviceB",
+      "target": "https://secure.backend2.internal:8443/serviceB",
+      "sslprofile": "client:demo-dpClientTLS",
+      "headers": {
+        "add": [
+          {"name": "X-Route-Id", "value": "serviceB-route"},
+          {"name": "X-Special-Flag", "value": "true"}
+        ],
+        "suppress": ["Authorization", "X-Internal-Only"]
+      }
+    },
+    {
+      "uri": "/IDPH",
+      "target": "http://lincoln.ilsos.net:9080/IDPH"
+    },
+    {
+      "uri": "/STAGEIDPH",
+      "target": "http://lincolnstage.ilsos.net:9080/IDPH"
+    },
+    {
+      "uri": "/auth-service",
+      "target": "http://apitest.ilsos.net:9080/auth-service"
+    },
+    {
+      "uri": "/devapecmpliancewebservice",
+      "target": "http://vipadev.ilsos.net:6831/cics/services/EPA0"
+    },
+    {
+      "uri": "/devhdsverification",
+      "target": "http://vipadev.ilsos.net:6947/cics/services/DSI02D"
+    },
+    {
+      "uri": "/devislosEttPort",
+      "target": "http://vipadev.ilsos.net:6907/IslosEttPort"
+    },
+    {
+      "uri": "/devIslosEttPort",
+      "target": "http://vipadev.ilsos.net:6907/cics/services/ERTI"
+    },
+    {
+      "uri": "/devIslosKioskrenewal",
+      "target": "https://vipadev.ilsos.net:7907/cics/services/DSI02e"
+    },
+    {
+      "uri": "/devkmkodsandcorr",
+      "target": "http://vipadev.ilsos.net:7907/cics/services/RT88"
+    },
+    {
+      "uri": "/devkmkioskrenewal",
+      "target": "https://vipadev.ilsos.net:7907/cics/services/RT86",
+      "sslprofile": "client:demo-dpClientTLS"
+    },
+    {
+      "uri": "/devnmvinsurancewebservice",
+      "target": "http://vipadev.ilsos.net:6831/cics/services/INS0"
+    },
+    {
+      "uri": "/devnmvclearmark",
+      "target": "https://vipadev.ilsos.net:6831/cics/services/DSG02A",
+      "sslprofile": "client:demo-dpClientTLS"
+    },
+    {
+      "uri": "/devnmvclerkserv",
+      "target": "http://vipadev.ilsos.net:6831/cics/services/RTIVR01A"
+    },
+    {
+      "uri": "/dmv-appointment-service",
+      "target": "http://apitest.ilsos.net:9080/dmv-appointment-service"
+    },
+    {
+      "uri": "/dsoiserviceserv",
+      "target": "http://vipapprd.ilsos.net:7907/cics/services/DSI02e"
+    },
+    {
+      "uri": "/economic-interest-service",
+      "target": "http://apitest.ilsos.net:9080/economic-interest-service"
+    },
+    {
+      "uri": "/epaverify-service",
+      "target": "https://vipapprd.ilsos.net:6831/cics/services/EPA0",
+      "sslprofile": "client:demo-dpClientTLS"
+    },
+    {
+      "uri": "/facility-finder-service",
+      "target": "http://apitest.ilsos.net:9080/facility-finder-service"
+    },
+    {
+      "uri": "/hdsverification",
+      "target": "https://vipapprd.ilsos.net:6947/cics/services/DSI02D",
+      "sslprofile": "client:demo-dpClientTLS"
+    },
+    {
+      "uri": "/IslosEttPort",
+      "target": "http://vipapprd.ilsos.net:6907/IslosEttPort"
+    },
+    {
+      "uri": "/insuranceverification",
+      "target": "http://stage.ilsos.net:9080/insuranceverification"
+    },
+    {
+      "uri": "/kmkodsandcorr",
+      "target": "http://vipapprd.ilsos.net:7907/cics/services/RT88"
+    },
+    {
+      "uri": "/kmkioskrenewal",
+      "target": "https://vipapprd.ilsos.net:7907/cics/services/RT86",
+      "sslprofile": "client:demo-dpClientTLS"
+    },
+    {
+      "uri": "/nmvinsurancewebservice",
+      "target": "http://vipapprd.ilsos.net:6831/cics/services/INS0"
+    },
+    {
+      "uri": "/nmvmarkservice",
+      "target": "https://vipapprd.ilsos.net:6831/cics/services/DSG02A",
+      "sslprofile": "client:demo-dpClientTLS"
+    },
+    {
+      "uri": "/nmvclerkserv",
+      "target": "http://vipapprd.ilsos.net:6831/cics/services/RTIVR01A"
+    },
+    {
+      "uri": "/notary-service",
+      "target": "http://apitest.ilsos.net:9080/notary-service"
+    },
+    {
+      "uri": "/traffic-cop-service",
+      "target": "http://apitest.ilsos.net:9080/traffic-cop-service"
+    },
+    {
+      "uri": "/vehicle-plate-service",
+      "target": "http://apitest.ilsos.net:9080/vehicle-plate-service"
+    }
+  ]
+}
